@@ -1,0 +1,121 @@
+media:
+  - name: images
+    label: Images
+    input: images
+    output: /images
+    extensions: [jpg, jpeg, png, webp, svg]
+    rename: safe
+  - name: pdf
+    label: PDF des articles
+    input: pdf
+    output: /pdf
+    extensions: [pdf]
+    rename: safe
+settings:
+  content:
+    merge: true
+content:
+  - name: articles
+    label: Mes articles
+    type: file
+    path: contenu/articles.json
+    format: json
+    fields:
+      - name: articles
+        label: Articles
+        description: "L'ordre n'a pas d'importance : le site trie par date."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date} : {titre}"
+        fields:
+          - { name: titre, label: Titre, type: string, required: true }
+          - { name: afficher, label: Afficher sur le site, type: boolean, default: true }
+          - name: media
+            label: Média
+            type: select
+            required: true
+            options:
+              values:
+                - { value: contexte, label: Contexte }
+                - { value: lemonde, label: Le Monde }
+                - { value: ap, label: Acteurs publics }
+                - { value: slate, label: Slate.fr }
+          - name: theme
+            label: Thème
+            type: select
+            required: true
+            options:
+              values:
+                - Élections municipales 2026
+                - Élection présidentielle 2027
+                - Actualité parlementaire
+                - Réforme de l’État
+                - Actualité des opérateurs de l’État
+                - "Magazine : données de santé"
+          - { name: date, label: Date de publication, type: date, required: true }
+          - { name: date_affichee, label: Date à afficher (facultatif), type: string, description: "Pour remplacer la date, par exemple : Mai 2026" }
+          - { name: chapo, label: Chapô, type: text }
+          - { name: lien, label: Lien vers l'article, type: string }
+          - { name: pdf, label: PDF (facultatif), type: file, options: { media: pdf, extensions: [pdf] } }
+  - name: parcours
+    label: Mon parcours
+    type: file
+    path: contenu/parcours.json
+    format: json
+    fields:
+      - { name: photo, label: Photo, type: image, options: { media: images } }
+      - { name: texte, label: Texte, type: text, description: "Une ligne vide sépare deux paragraphes." }
+  - name: cv
+    label: Mon CV
+    type: file
+    path: contenu/cv.json
+    format: json
+    fields:
+      - { name: accroche, label: Accroche, type: text }
+      - name: rubriques
+        label: Rubriques
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{titre}" }
+        fields:
+          - { name: titre, label: Nom de la rubrique, type: string }
+          - name: lignes
+            label: Lignes
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: "{titre}" }
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: precision, label: "Contrat, lieu, dates", type: string }
+              - { name: texte, label: Description, type: text }
+  - name: site
+    label: Accueil, contact et réglages
+    type: file
+    path: contenu/site.json
+    format: json
+    fields:
+      - { name: nom, label: Nom affiché en haut, type: string }
+      - { name: bandeau, label: Bandeau, type: image, options: { media: images } }
+      - { name: accueil_titre, label: Titre de l'accueil, type: string }
+      - { name: accueil_texte, label: Texte de l'accueil, type: text }
+      - { name: nombre_recents, label: Nombre d'articles récents, type: number }
+      - { name: encart_titre, label: Titre de l'encart des médias, type: string }
+      - name: medias
+        label: Médias
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{nom}" }
+        fields:
+          - { name: nom, label: Nom, type: string }
+          - { name: code, label: Code (ne pas changer), type: string }
+          - { name: statut, label: "Statut (stage, pige…)", type: string }
+          - { name: description, label: Description, type: string }
+          - { name: logo, label: Logo, type: image, options: { media: images } }
+          - { name: themes, label: Ordre des thèmes, type: string, list: true }
+          - { name: page_auteur, label: Lien vers ma page auteur, type: string }
+      - { name: contact_texte, label: Texte de la page Contact, type: text }
+      - { name: linkedin, label: Lien LinkedIn, type: string }
+      - { name: email, label: Adresse e-mail, type: string }
+      - { name: mentions_legales, label: Mentions légales, type: text }
