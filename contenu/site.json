@@ -1,0 +1,66 @@
+{
+  "nom": "Simon Gendrel",
+  "description": "Les articles de Simon Gendrel, journaliste politique.",
+  "bandeau": "/images/bandeau.svg",
+  "accueil_titre": "Simon Gendrel, journaliste politique",
+  "accueil_texte": "Vie parlementaire, élections, réforme de l’État : je suis l’actualité politique, du Palais-Bourbon aux communes.",
+  "nombre_recents": 6,
+  "encart_titre": "J’ai écrit pour",
+  "medias": [
+    {
+      "nom": "Contexte",
+      "code": "contexte",
+      "statut": "Stage",
+      "description": "Politique nationale, pour l’édition Pouvoirs.",
+      "logo": "",
+      "themes": [
+        "Actualité parlementaire",
+        "Élections municipales 2026"
+      ],
+      "page_auteur": "https://www.contexte.com/equipe/simon-gendrel_182115"
+    },
+    {
+      "nom": "Le Monde",
+      "code": "lemonde",
+      "statut": "Stage",
+      "description": "Service politique, pour le journal et le site.",
+      "logo": "/images/logo-le-monde.svg",
+      "themes": [
+        "Élections municipales 2026",
+        "Actualité parlementaire"
+      ],
+      "page_auteur": "https://www.lemonde.fr/signataires/simon-gendrel/"
+    },
+    {
+      "nom": "Acteurs publics",
+      "code": "ap",
+      "statut": "",
+      "description": "Réforme de l’État, pour la newsletter et le magazine.",
+      "logo": "/images/logo-acteurs-publics.svg",
+      "themes": [
+        "Élections municipales 2026",
+        "Élection présidentielle 2027",
+        "Actualité parlementaire",
+        "Réforme de l’État",
+        "Actualité des opérateurs de l’État",
+        "Magazine : données de santé"
+      ],
+      "page_auteur": "https://acteurspublics.fr/auteur/gendrel-simon/"
+    },
+    {
+      "nom": "Slate.fr",
+      "code": "slate",
+      "statut": "Pige",
+      "description": "Campagne présidentielle.",
+      "logo": "",
+      "themes": [
+        "Élection présidentielle 2027"
+      ],
+      "page_auteur": ""
+    }
+  ],
+  "contact_texte": "Une question, une remarque, une proposition ? Vous pouvez me joindre sur LinkedIn ou par e-mail.",
+  "linkedin": "https://www.linkedin.com/in/simon-gendrel-a193761bb/",
+  "email": "simon.gdrl@gmail.com",
+  "mentions_legales": "Éditeur du site : Simon Gendrel, simon.gdrl@gmail.com\n\nHébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis\n\nLes articles présentés ont été publiés par les médias mentionnés. Les textes, photographies, noms et logos restent la propriété de leurs titulaires respectifs. Toute reproduction nécessite leur autorisation."
+}

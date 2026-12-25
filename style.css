@@ -1,0 +1,138 @@
+/* Pour changer l'ambiance du site, modifie ces quatre couleurs. */
+:root {
+  --encre: #15181c;
+  --gris: #626870;
+  --filet: #dfe2e5;
+  --accent: #1d3f6e;
+  --texte: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --ui: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0 auto; max-width: 70rem; padding: 0 2rem; background: #fff; color: var(--encre); font: 1.0625rem/1.6 var(--texte); }
+h1, h2, h3, h4 { margin: 0; line-height: 1.2; text-wrap: balance; }
+p { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; text-decoration-color: var(--filet); text-decoration-thickness: 1px; text-underline-offset: .25em; }
+a:hover { color: var(--accent); text-decoration-color: currentColor; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+sup { font-size: .65em; line-height: 0; }
+
+/* En-tête et pied de page */
+.entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; padding: 2.25rem 0 1.5rem; border-bottom: 1px solid var(--encre); }
+.nom { font-size: 1.375rem; font-weight: 700; text-decoration: none; }
+.entete nav { display: flex; flex-wrap: wrap; gap: 0 1.75rem; font: .9375rem/1.5 var(--ui); }
+.entete nav a { padding: .4rem 0; text-decoration: none; }
+.entete nav a[aria-current] { box-shadow: inset 0 -1px var(--encre); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; margin-top: 6rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--encre); font: .875rem/1.5 var(--ui); }
+
+/* Titres de page */
+.intro { max-width: 46rem; padding: 3.5rem 0 4rem; }
+.intro h1, .titre-page { font-weight: 400; font-size: clamp(2.125rem, 5vw, 3.25rem); letter-spacing: -.015em; }
+.intro p { margin-top: 1.25rem; max-width: 36rem; font-size: 1.25rem; color: var(--gris); }
+.titre-page { padding: 3rem 0 2.5rem; }
+.rubrique-titre { padding-bottom: 1rem; border-bottom: 1px solid var(--filet); font: 500 1rem/1.4 var(--ui); }
+
+/* Un article : logo, titre, chapô */
+.carte { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .75rem 2rem; padding: 2rem 0; border-bottom: 1px solid var(--filet); }
+.marque { font: .8125rem/1.4 var(--ui); color: var(--gris); }
+.marque time { display: block; margin-top: .75rem; }
+.logo { display: block; height: auto; }
+.logo-ap { width: 7.5rem; }
+.logo-lemonde { width: 6.25rem; }
+.logo-texte { font: 700 1.25rem/1.2 var(--ui); letter-spacing: -.02em; color: var(--encre); }
+.carte h3, .carte h4 { font-size: 1.375rem; }
+.carte h3 a, .carte h4 a { text-decoration: none; }
+.chapo { margin-top: .75rem; color: #3b4047; }
+.liens { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1rem; font: .875rem/1.7 var(--ui); }
+.liens a { text-decoration-color: var(--gris); }
+
+.chapo p + p, .recit p + p, .accroche p + p { margin-top: 1em; }
+
+/* Bandeau */
+.bandeau { margin-top: 1.5rem; }
+.bandeau img { display: block; width: 100%; height: auto; aspect-ratio: 5; object-fit: cover; object-position: 50% 100%; }
+.bandeau-fin img { aspect-ratio: 10; }
+
+/* Accueil */
+.media-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; }
+.statut { font: .8125rem/1.4 var(--ui); color: var(--gris); }
+.accueil { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 4rem; align-items: start; }
+.encart { padding: 1.5rem; background: #f5f6f7; }
+.encart li { padding: 1.5rem 0; border-bottom: 1px solid var(--filet); }
+.encart li:last-child { padding-bottom: 0; border: 0; }
+.encart a { display: inline-block; text-decoration: none; }
+.encart p { margin-top: .75rem; font: .875rem/1.5 var(--ui); color: var(--gris); }
+.encart .logo-ap { width: 9.5rem; }
+.encart .logo-lemonde { width: 7.5rem; }
+.encart .logo-texte { font-size: 1.5rem; }
+.tous { padding-top: 2rem; font-family: var(--ui); font-size: 1rem; }
+.tous a { text-decoration-color: var(--encre); }
+
+/* Tous les articles */
+.archives { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 4rem; align-items: start; }
+.sommaire { position: sticky; top: 2rem; font: .9375rem/1.4 var(--ui); }
+.sommaire a { display: block; padding: .3rem 0; text-decoration: none; color: var(--gris); }
+.sommaire a:hover { color: var(--accent); }
+.sommaire .som-media { color: var(--encre); font-weight: 700; }
+.sommaire > ul > li + li { margin-top: 1.25rem; }
+.media + .media { margin-top: 5rem; }
+.media, .theme { scroll-margin-top: 1.5rem; }
+.media-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--encre); }
+.toutes { font: .875rem/1.4 var(--ui); color: var(--accent); text-decoration: none; border: 1px solid var(--accent); border-radius: 2px; padding: .4rem .75rem; }
+.toutes:hover { background: var(--accent); color: #fff; }
+.media-tete h2 { font-weight: 400; font-size: 2.125rem; }
+.theme { padding-top: 2.25rem; }
+.theme > h3 { font: 500 1.125rem/1.4 var(--ui); color: var(--accent); }
+.theme .carte:last-child { border-bottom: 0; }
+
+/* CV et parcours */
+.accroche { max-width: 42rem; font-size: 1.25rem; }
+button { margin-top: 1.75rem; padding: .65rem 1.1rem; border: 1px solid var(--encre); border-radius: 2px; background: none; color: inherit; font: .9375rem var(--ui); cursor: pointer; }
+button:hover { border-color: var(--accent); color: var(--accent); }
+.rubrique { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1rem 4rem; margin-top: 3rem; padding-top: 1.75rem; border-top: 1px solid var(--filet); }
+.rubrique > h2 { font: 500 1rem/1.5 var(--ui); }
+.poste { max-width: 42rem; }
+.poste + .poste { margin-top: 2rem; }
+.poste h3 { font-size: 1.25rem; }
+.poste p { margin-top: .5rem; }
+.poste .infos { margin-top: .3rem; font: .875rem/1.5 var(--ui); color: var(--gris); }
+.contacts { margin-top: 2.5rem; max-width: 42rem; border-top: 1px solid var(--filet); }
+.contacts li { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: 1.25rem 0; border-bottom: 1px solid var(--filet); font-size: 1.125rem; }
+.contacts span { font: .9375rem/1.9 var(--ui); color: var(--gris); }
+.contacts a { text-decoration-color: var(--encre); overflow-wrap: anywhere; }
+.parcours { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 4rem; align-items: start; }
+.parcours img { display: block; width: 100%; height: auto; }
+.recit { max-width: 38rem; }
+.recit h2 { margin: 2.25rem 0 .5rem; font-size: 1.375rem; }
+.recit h2:first-child { margin-top: 0; }
+
+@media (max-width: 56rem) {
+  .accueil, .archives, .parcours { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
+  .sommaire { position: static; padding-bottom: 2rem; border-bottom: 1px solid var(--filet); }
+  .sommaire a { padding: .45rem 0; }
+  .parcours img { max-width: 15rem; }
+}
+@media (max-width: 40rem) {
+  body { padding: 0 1.25rem; }
+  .entete { padding-top: 1.5rem; }
+  .entete nav { gap: 0 .75rem; font-size: .8125rem; }
+  .bandeau img { aspect-ratio: 3; }
+  .bandeau-fin img { aspect-ratio: 6; }
+  .intro { padding: 3rem 0; }
+  .titre-page { padding: 3rem 0 2rem; }
+  .carte, .rubrique { grid-template-columns: minmax(0, 1fr); }
+  .marque { display: flex; justify-content: space-between; align-items: center; }
+  .marque time { margin: 0; }
+  .carte h3, .carte h4 { font-size: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  .entete nav, .bandeau, button, footer { display: none; }
+  body { font-size: 10pt; padding: 0; }
+  .titre-page { padding: 1rem 0; font-size: 20pt; }
+  .accroche { font-size: 11pt; }
+  .rubrique { grid-template-columns: 8rem 1fr; gap: 1rem; margin-top: 1rem; padding-top: .75rem; }
+  .poste { break-inside: avoid; }
+  .poste + .poste { margin-top: .75rem; }
+}

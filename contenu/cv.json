@@ -1,0 +1,90 @@
+{
+  "accroche": "Passionné de journalisme, je manifeste un fort intérêt pour l’actualité politique. À l’ouverture de la séquence présidentielle, je suis disponible pour rejoindre une rédaction.",
+  "rubriques": [
+    {
+      "titre": "Journalisme",
+      "lignes": [
+        {
+          "titre": "Pigiste",
+          "precision": "Depuis novembre 2026",
+          "texte": "Slate.fr : article sur la campagne présidentielle."
+        },
+        {
+          "titre": "Acteurs publics",
+          "precision": "CDD, Neuilly-sur-Seine, février à juin 2026",
+          "texte": "Journaliste spécialisé dans le suivi des politiques nationales en matière de réforme de l’État. Rédaction d’articles pour la newsletter et le magazine."
+        },
+        {
+          "titre": "Le Monde",
+          "precision": "Stage, Paris, novembre à décembre 2025",
+          "texte": "Rédacteur au service politique. Suivi de la vie parlementaire et des élections municipales de 2026, pour le journal et le site. Pigiste pour le service politique par la suite."
+        },
+        {
+          "titre": "Contexte",
+          "precision": "Stage, Paris, mars à septembre 2025",
+          "texte": "Rédacteur pour l’édition Pouvoirs. Suivi de l’actualité politique nationale, notamment des élections municipales de 2026. Contribution au briefing quotidien et au site."
+        }
+      ]
+    },
+    {
+      "titre": "Recherche",
+      "lignes": [
+        {
+          "titre": "UMR CNRS Arènes",
+          "precision": "Stage, Rennes, juin à août 2024",
+          "texte": "Ethnographie de la convention « Université en transition » de l’Université de Rennes 1 et participation à la rédaction du plan de transition écologique et sociale adopté par l’établissement.\n\n[Lire le rapport de la convention](https://www.calameo.com/books/007126915573fc2fa47f9)"
+        }
+      ]
+    },
+    {
+      "titre": "Formation",
+      "lignes": [
+        {
+          "titre": "Master 2 Science politique, Affaires internationales au local",
+          "precision": "Faculté de droit et de science politique de Rennes, 2024-2025",
+          "texte": "Mémoire : « L’impact différencié des collectivités territoriales et de l’Union européenne dans la construction des politiques publiques françaises »."
+        },
+        {
+          "titre": "Master 1 Science politique, Théorie politique : justice et démocratie",
+          "precision": "Faculté de droit et de science politique de Rennes, 2023-2024",
+          "texte": "Mémoire : « Entre identité et mobilisation : la circulation de l’objet politique dans le mouvement ultra »."
+        },
+        {
+          "titre": "Licence de droit, mention Science politique",
+          "precision": "Faculté de droit et de science politique de Rennes, 2020-2023",
+          "texte": ""
+        }
+      ]
+    },
+    {
+      "titre": "Engagements",
+      "lignes": [
+        {
+          "titre": "Journal Arespublica",
+          "precision": "2021-2025",
+          "texte": "Articles sur la politique, le sport et l’écologie dans le journal étudiant de l’Université Rennes 1."
+        },
+        {
+          "titre": "Parlement des étudiants de Rennes",
+          "precision": "IEP de Rennes, 2022-2024",
+          "texte": "Association qui fait découvrir les institutions par des simulations de séances parlementaires."
+        },
+        {
+          "titre": "FC La Chapelle-des-Fougeretz / Montgermont",
+          "precision": "2017-2022",
+          "texte": "Dirigeant de l’équipe de football U15."
+        }
+      ]
+    },
+    {
+      "titre": "Langues et étranger",
+      "lignes": [
+        {
+          "titre": "Anglais C1, espagnol B2",
+          "precision": "",
+          "texte": "Programme vacances-travail en Australie en 2023."
+        }
+      ]
+    }
+  ]
+}
